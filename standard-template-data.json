@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-04T10:33:48.139771375Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-08T10:27:48.353602999Z",
     "templateType": "trip_i",
     "propertyId": "5141c279-5071-428f-b334-4375f918600a",
     "homepageId": "01a2408c-1ec7-794a-80cf-6816b219c5c5"
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "dunia.co.kr",
-    "realtimeBookingId": "",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1672341",
     "ybsId": "73209",
     "tripPropertyId": "12338",
     "partnerType": "distributor_b",
